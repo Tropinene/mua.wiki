@@ -280,14 +280,14 @@ print f2p 233
 
 ## 数值计算
 
-- - [ ] `random <number>`：返回[0,number)的一个随机数
-- - [ ] `int <number>`: floor the int
-- - [ ] `sqrt <number>`：返回number的平方根
+- - [x] `random <number>`：返回[0,number)的一个随机数
+- - [x] `int <number>`: floor the int
+- - [x] `sqrt <number>`：返回number的平方根
 
 ## 其他操作
 
 - - [ ] `save <word>`：在名为word的文件中，以源码形式保存当前命名空间内的名字及其对应的值（即将形如 `make <key> <value>` 的代码写入文件），返回文件名
-- - [ ] `load <word>`：执行名为word的文件中所有代码，返回true
+- - [x] `load <word>`：执行名为word的文件中所有代码，返回true
 - - [ ] `erall`：清除当前命名空间的全部内容，返回true
 
 *注：闭包的 `save` 相对比较复杂，测试中 `save` 只涉及全局变量，不考察闭包 `save` 后 `load` 行为是否正确。有兴趣的同学可以尝试实现。*
@@ -296,4 +296,4 @@ print f2p 233
 
 系统提供了一些常用的量，或可以由其他操作实现但是常用的操作，作为固有的名字。这些名字是可以被删除（erase）的。
 
-- - [ ] `pi`：3.14159
+- - [x] `pi`：3.14159
