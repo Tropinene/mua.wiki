@@ -43,12 +43,12 @@ Revised 2022-1-2
 
 基本操作有：
 
-- - [ ] `make <name> <value>`： 将value绑定到name上，绑定后的名字位于当前命名空间，返回value。此文档中的基本操作的名字不能重新命名
-- - [ ] `thing <name>`：返回word所绑定的值
-- - [ ] `:<name>`：与thing相同
-- - [ ] `print <value>`：输出value，返回这个value
-- - [ ] `read`：返回一个从标准输入读取的数字或字
-- - [ ] 运算符operator
+- - [x] `make <name> <value>`： 将value绑定到name上，绑定后的名字位于当前命名空间，返回value。此文档中的基本操作的名字不能重新命名
+- - [x] `thing <name>`：返回word所绑定的值
+- - [x] `:<name>`：与thing相同
+- - [x] `print <value>`：输出value，返回这个value
+- - [x] `read`：返回一个从标准输入读取的数字或字
+- - [x] 运算符operator
   - `add`, `sub`, `mul`, `div`, `mod`：`<operator> <number> <number>`
 
 *⬆️ 第一次提交做到这里 ⬆️*
