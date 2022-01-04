@@ -56,19 +56,19 @@ Revised 2022-1-2
 ------
 
 - - [ ] `erase <name>`：清除word所绑定的值，返回原绑定的值
-- - [ ] `isname <word>`：返回word是否是一个名字，true/false
-- - [ ] `run <list>`：运行list中的代码，返回list中执行的最后一个op的返回值
-- - [ ] `eq`, `gt`, `lt`：`<operator> <number|word> <number|word>`
-- - [ ] `and`, `or`：`<operator> <bool> <bool>`
-- - [ ] `not`：`not <bool>`
+- - [x] `isname <word>`：返回word是否是一个名字，true/false
+- - [x] `run <list>`：运行list中的代码，返回list中执行的最后一个op的返回值
+- - [x] `eq`, `gt`, `lt`：`<operator> <number|word> <number|word>`
+- - [x] `and`, `or`：`<operator> <bool> <bool>`
+- - [x] `not`：`not <bool>`
 
 ### 判断
 
-- - [ ] `if <bool> <list1> <list2>`：如果bool为真，则执行list1，否则执行list2。list均可以为空表，返回list1或list2执行后的结果。如果被执行的是空表，返回空表。如果被执行的表只有一项，且非OP，返回该项。
-- - [ ] `isnumber <value>`：返回value是否是数字
-- - [ ] `isword <value>`：返回value是否是字
-- - [ ] `islist <value>`：返回value是否是表
-- - [ ] `isbool <value>`：返回value是否是布尔量
+- - [x] `if <bool> <list1> <list2>`：如果bool为真，则执行list1，否则执行list2。list均可以为空表，返回list1或list2执行后的结果。如果被执行的是空表，返回空表。如果被执行的表只有一项，且非OP，返回该项。
+- - [x] `isnumber <value>`：返回value是否是数字
+- - [x] `isword <value>`：返回value是否是字
+- - [x] `islist <value>`：返回value是否是表
+- - [x] `isbool <value>`：返回value是否是布尔量
 - - [ ] `isempty <word|list>`: 返回word/list是否是空字/空列表
 
 ## 函数定义和调用
@@ -297,3 +297,7 @@ print f2p 233
 系统提供了一些常用的量，或可以由其他操作实现但是常用的操作，作为固有的名字。这些名字是可以被删除（erase）的。
 
 - - [x] `pi`：3.14159
+
+## 自行添加
+
+- - [x] `exit`：退出MUA解释器。
