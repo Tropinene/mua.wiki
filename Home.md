@@ -1,7 +1,7 @@
 Welcome to the mua wiki!
 # MUA语法说明
 
-Revised 2022-1-2
+Revised 2022-1-4
 
 ## 基本数据类型value
 
