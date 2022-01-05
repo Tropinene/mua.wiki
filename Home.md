@@ -1,7 +1,7 @@
 Welcome to the mua wiki!
 # MUA语法说明
 
-Revised 2022-1-4
+Revised 2022-1-5
 
 ## 基本数据类型value
 
@@ -58,7 +58,7 @@ Revised 2022-1-4
 - - [ ] `erase <name>`：清除word所绑定的值，返回原绑定的值
 - - [x] `isname <word>`：返回word是否是一个名字，true/false
 - - [x] `run <list>`：运行list中的代码，返回list中执行的最后一个op的返回值
-- - [ ] `eq`, `gt`, `lt`：`<operator> <number|word> <number|word>`
+- - [x] `eq`, `gt`, `lt`：`<operator> <number|word> <number|word>`
 - - [x] `and`, `or`：`<operator> <bool> <bool>`
 - - [x] `not`：`not <bool>`
 
