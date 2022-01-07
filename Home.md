@@ -69,7 +69,7 @@ Revised 2022-1-5
 - - [x] `isword <value>`：返回value是否是字
 - - [x] `islist <value>`：返回value是否是表
 - - [x] `isbool <value>`：返回value是否是布尔量
-- - [ ] `isempty <word|list>`: 返回word/list是否是空字/空列表
+- - [x] `isempty <word|list>`: 返回word/list是否是空字/空列表
 
 ## 函数定义和调用
 - [ ] 函数
@@ -260,21 +260,21 @@ print f2p 233
 
   - 用`readlist`读入的只可能是单层的表
 
-- - [ ] `word <word> <word|number|bool>`：将两个word合并为一个word，第二个值可以是word、number或bool
+- - [x] `word <word> <word|number|bool>`：将两个word合并为一个word，第二个值可以是word、number或bool
 
-- - [ ] `sentence <value1> <value2>`：将value1和value2合并成一个表，两个值的元素并列，value1的在value2的前面
+- - [x] `sentence <value1> <value2>`：将value1和value2合并成一个表，两个值的元素并列，value1的在value2的前面
 
-- - [ ] `list <value1> <value2>`：将两个值合并为一个表，如果值为表，则不打开这个表
+- - [x] `list <value1> <value2>`：将两个值合并为一个表，如果值为表，则不打开这个表
 
-- - [ ] `join <list> <value>`：将value作为list的最后一个元素加入到list中（如果value是表，则整个value成为表的最后一个元素）
+- - [x] `join <list> <value>`：将value作为list的最后一个元素加入到list中（如果value是表，则整个value成为表的最后一个元素）
 
-- - [ ] `first <word|list>`：返回word的第一个字符，或list的第一个元素
+- - [x] `first <word|list>`：返回word的第一个字符，或list的第一个元素
 
-- - [ ] `last <word|list>`：返回word的最后一个字符，list的最后一个元素
+- - [x] `last <word|list>`：返回word的最后一个字符，list的最后一个元素
 
-- - [ ] `butfirst <word|list>`：返回除第一个元素外剩下的表，或除第一个字符外剩下的字
+- - [x] `butfirst <word|list>`：返回除第一个元素外剩下的表，或除第一个字符外剩下的字
 
-- - [ ] `butlast <word|list>`：返回除最后一个元素外剩下的表，或除最后一个字符外剩下的字
+- - [x] `butlast <word|list>`：返回除最后一个元素外剩下的表，或除最后一个字符外剩下的字
 
 *注：如果字表处理操作产生了函数，则该函数在**产生**时捕获变量形成闭包。*
 
